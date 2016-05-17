@@ -11,6 +11,7 @@
 "fail": false|true,
 "init_prologue": "hex string",
 "init_psk": "hex string",
+"init_ssk": "hex string",
 "init_static": "hex string",
 "init_semiephemeral": "hex string",
 "init_ephemeral": "hex string",
@@ -18,6 +19,7 @@
 "init_remote_semiephemeral": "hex string",
 "resp_prologue": "hex string",
 "resp_psk": "hex string",
+"resp_ssk": "hex string",
 "resp_static": "hex string",
 "resp_semiephemeral": "hex string",
 "resp_ephemeral": "hex string",
@@ -28,7 +30,8 @@
 "payload": "hex string",
 "ciphertext": "hex string"
 }, ...
-]
+],
+"handshake_hash": "hex string"
 }, ...
 ]
 }
@@ -45,5 +48,10 @@ if a handshake pattern has three messages in it, the responder will
 send the first non-handshake Noise message. For one-way patterns the
 messages simply flow from the initiator to the responder.
 
+The `handshake_hash` key specifies the handshake hash value at the end
+of a successful handshake.
+
 # Examples
 * [cacophony](https://github.com/centromere/cacophony/blob/master/vectors/cacophony.txt)
+* [noise-c-basic](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-basic.txt)
+* [noise-c-ssk](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-ssk.txt)
