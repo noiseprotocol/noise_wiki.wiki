@@ -4,7 +4,7 @@
 "vectors": [
 {
 "name": "arbitrary string",
-"pattern": "NN|KN|NK|KK|NX|KX|XN|IN|XK|IK|XX|IX|XR|N|K|X",
+"pattern": "NN|KN|NK|KK|NX|KX|XN|IN|XK|IK|XX|IX|N|K|X",
 "dh": "25519|448",
 "cipher": "AESGCM|ChaChaPoly",
 "hash": "SHA256|SHA512|BLAKE2s|BLAKE2b",
