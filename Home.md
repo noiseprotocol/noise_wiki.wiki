@@ -8,6 +8,8 @@ Developer Resources
 
 [[Benchmarks]]
 
+[[Library Feature Matrix]]
+
 Explanation
 ------------
 
