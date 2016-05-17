@@ -48,8 +48,10 @@ if a handshake pattern has three messages in it, the responder will
 send the first non-handshake Noise message. For one-way patterns the
 messages simply flow from the initiator to the responder.
 
-The `handshake_hash` key specifies the handshake hash value at the end
-of a successful handshake.
+The `handshake_hash` key specifies the expected handshake hash value
+for both parties at the end of a successful handshake.  If `fail` is
+true and the failure occurs on a handshake packet, then the handshake
+hash key should be ignored.
 
 # Examples
 * [cacophony](https://github.com/centromere/cacophony/blob/master/vectors/cacophony.txt)
