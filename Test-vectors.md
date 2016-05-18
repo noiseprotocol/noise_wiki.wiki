@@ -25,13 +25,13 @@
 "resp_ephemeral": "hex string",
 "resp_remote_static": "hex string",
 "resp_remote_semiephemeral": "hex string",
+"handshake_hash": "hex string",
 "messages": [
 {
 "payload": "hex string",
 "ciphertext": "hex string"
 }, ...
-],
-"handshake_hash": "hex string"
+]
 }, ...
 ]
 }
@@ -41,17 +41,17 @@ All `init_` and `resp_` keys (*except* the prologues) are optional and
 may be null or omitted entirely. The `fail` key, if omitted, defaults
 to false. All other keys are mandatory.
 
+The `handshake_hash` key specifies the expected handshake hash value
+for both parties at the end of a successful handshake.  If `fail` is
+true and the failure occurs on a handshake packet, then the
+`handshake_hash` key should be ignored.
+
 The messages array describes a conversation alternating between the
 initiator and responder, starting with the initiator. No distinction is
 made between when the handshake begins and when it is complete. I.e.,
 if a handshake pattern has three messages in it, the responder will
 send the first non-handshake Noise message. For one-way patterns the
 messages simply flow from the initiator to the responder.
-
-The `handshake_hash` key specifies the expected handshake hash value
-for both parties at the end of a successful handshake.  If `fail` is
-true and the failure occurs on a handshake packet, then the handshake
-hash key should be ignored.
 
 # Examples
 * [cacophony](https://raw.githubusercontent.com/centromere/cacophony/master/vectors/cacophony.txt)
