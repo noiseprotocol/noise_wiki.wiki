@@ -37,9 +37,12 @@
 }
 ```
 
-All `init_` and `resp_` keys (*except* the prologues) are optional and
-may be null or omitted entirely. The `fail` key, if omitted, defaults
-to false. All other keys are mandatory.
+The following keys are optional:
+* `init_*` and `resp_*` (*except* the prologues)
+* `handshake_hash`
+
+Optional keys may be null or omitted entirely. The `fail` key, if
+omitted, defaults to false. All other keys are mandatory.
 
 The `handshake_hash` key specifies the expected handshake hash value
 for both parties at the end of a successful handshake.  If `fail` is
