@@ -54,6 +54,6 @@ true and the failure occurs on a handshake packet, then the handshake
 hash key should be ignored.
 
 # Examples
-* [cacophony](https://github.com/centromere/cacophony/blob/master/vectors/cacophony.txt)
+* [cacophony](https://raw.githubusercontent.com/centromere/cacophony/master/vectors/cacophony.txt)
 * [noise-c-basic](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-basic.txt)
 * [noise-c-ssk](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-ssk.txt)
