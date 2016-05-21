@@ -82,10 +82,11 @@ the pattern set to `XXfallback`.  The `init_remote_static` value is ignored
 when the handshake restarts and the `init_*` and `resp_*` fields are reversed
 in meaning.
 
-The initiator's semi-ephemeral key is carried across from `IK` to `XXfallback`.
-This value does not explicitly appear in the test case.  It is assumed that
-the implementation will extract the value from the first `IK` handshake
-message and pass it to the `XXfallback` session.
+The initiator's semi-ephemeral public key is carried across from `IK` to
+`XXfallback`.  This value does not explicitly appear in the test case as an
+`init_*` or `resp_*` field.  It is assumed that the implementation will extract
+the value from the first `IK` handshake message and pass it to the `XXfallback`
+session.
 
 The second message in the `messages` array is the initial `XXfallback`
 handshake message from the former responder (now the initiator) back to
