@@ -78,7 +78,7 @@ to trigger the fallback (they would normally correspond for a successful `IK` ha
 The first message in the `messages` array is the initial `IK` handshake
 message from initiator to responder.  The responder fails on this message
 and triggers fallback.  The roles are reversed and the handshake restarts with
-the pattern set to "XXfallback".  The `init_remote_static` value is ignored
+the pattern set to `XXfallback`.  The `init_remote_static` value is ignored
 when the handshake restarts and the `init_*` and `resp_*` fields are reversed
 in meaning.
 
