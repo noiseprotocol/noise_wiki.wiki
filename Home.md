@@ -10,6 +10,8 @@ Developer Resources
 
 [[Library Feature Matrix]]
 
+[[Post-Quantum Noise with New Hope]]
+
 Explanation
 ------------
 
