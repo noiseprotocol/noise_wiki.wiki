@@ -17,7 +17,7 @@ Explanation
 
 [Slides from Stanford Security Seminar 2016 by Trevor Perrin](https://noiseprotocol.org/docs/noise_stanford_seminar_2016.pdf)
 
-Experimental Features
-----------------------
+Experimental
+-------------
 
 [[Post-Quantum Noise with New Hope]]
