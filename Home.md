@@ -21,3 +21,4 @@ Experimental
 -------------
 
 [[Post-Quantum Noise with New Hope]]
+[[Authentication-only-modes-functions-for-Noise]]
