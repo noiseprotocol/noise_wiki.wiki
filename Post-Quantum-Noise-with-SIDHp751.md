@@ -93,3 +93,15 @@ to perform `e = GENERATE_KEYPAIR(re)`.  If `e` is labelled as Bob,
 then the New Hope back end can obtain the parameters provided by Alice
 from the supplied `re` argument.  An error will occur if `re` is empty
 at that point.
+
+## SIDPHp751 in Noise-C
+
+The `sidh` branch of Noise-C contains an experimental implementation of
+the details described above.  All handshake patterns are working.
+
+The performance of the reference code is not great though.  Even with the AMD64
+assembly version, keypair generation is more than 100 times slower than with
+New Hope (by contrast, shared secret generation is quite fast).
+
+Because Noise requires the use of ephemeral keys, all handshake types will incur a
+significant performance penalty if SIDHp751 is used.
