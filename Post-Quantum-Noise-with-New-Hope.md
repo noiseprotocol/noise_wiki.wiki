@@ -231,3 +231,7 @@ suitable for use in all handshake patterns.  However, given that
 post-quantum algorithms are usually slower than regular DH algorithms
 and involve more data on the wire, there may still be some value in
 combining the methods as described above.
+
+The companion page [[Post-Quantum Noise with SIDHp751]] discusses how
+SIDHp751 can be used as a true drop-in replacement suitable for use
+in all handshake patterns.
