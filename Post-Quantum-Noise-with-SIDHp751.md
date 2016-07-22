@@ -1,6 +1,6 @@
 # Post-Quantum Noise with SIDHp751
 
-This page describes an extension of [Post-Quantum Noise with New Hope]
+This page describes an extension of [[Post-Quantum Noise with New Hope]]
 to also include support for the post-quantum SIDHp751 algorithm;
 [paper](https://eprint.iacr.org/2016/413.pdf),
 [reference code](https://www.microsoft.com/en-us/download/details.aspx?id=52438).
