@@ -27,7 +27,7 @@ Curve448 than New Hope.  SIDHp751 supports both ephemeral and static keys,
 so every Noise handshake pattern can be used.
 
 Note: The paper is very insistent that static public keys *must* be
-verified or the security of the system could be compromised.
+validated or the security of the system could be compromised.
 
 The API is more "balanced" than New Hope, but it requires different
 keypair and shared secret generation functions on each side:
