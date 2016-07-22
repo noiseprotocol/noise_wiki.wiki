@@ -22,4 +22,6 @@ Experimental
 
 [[Post-Quantum Noise with New Hope]]
 
+[[Post-Quantum Noise with SIDHp751]]
+
 [[Authentication-only-modes-functions-for-Noise]]
