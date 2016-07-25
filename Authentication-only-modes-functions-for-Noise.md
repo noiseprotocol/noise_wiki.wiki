@@ -5,7 +5,7 @@ Some alternate definitions for ENCRYPT and DECRYPT are provided below for docume
 HMAC, as used in Noise, takes a _message_ parameter. We can redefine that parameter using the arguments to Encrypt and Decrypt:
 
 ```
-message := plaintext || len(ad) || ad || plaintext
+message := n || len(ad) || ad || plaintext
 tag := HMAC(key, message)
 ```
 
