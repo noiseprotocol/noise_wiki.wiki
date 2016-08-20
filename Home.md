@@ -17,6 +17,13 @@ Explanation
 
 [Slides from Stanford Security Seminar 2016 by Trevor Perrin](https://noiseprotocol.org/docs/noise_stanford_seminar_2016.pdf)
 
+Proposed Extensions
+-------------------
+
+[Additional Forward Secrecy](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_forward_secrecy.md)
+
+[Using the Post-Quantum New Hope Algorithm](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_newhope.md)
+
 Experimental
 -------------
 
