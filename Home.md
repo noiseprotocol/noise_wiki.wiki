@@ -22,7 +22,7 @@ Proposed Extensions
 
 [Additional Forward Secrecy](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_forward_secrecy.md)
 
-[Using the Post-Quantum New Hope Algorithm](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_newhope.md)
+[Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_newhope.md)
 
 Experimental
 -------------
