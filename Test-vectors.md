@@ -53,7 +53,7 @@ true and the failure occurs on a handshake packet, then the
 
 The messages array describes a conversation alternating between the
 initiator and responder, starting with the initiator. No distinction is
-made between when the handshake begins and when it is complete. I.e.,
+made between when the handshake begins and when it is complete. E.g.,
 if a handshake pattern has three messages in it, the responder will
 send the first non-handshake Noise message. For one-way patterns the
 messages simply flow from the initiator to the responder.
