@@ -20,7 +20,9 @@ Explanation
 Proposed Extensions
 -------------------
 
-[Additional Forward Secrecy](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_forward_secrecy.md)
+[Additional Forward Secrecy](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_forward_secrecy.md) - redefining existing tokens.
+
+[Hybrid Forward Secrecy](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_hybrid_forward_secrecy.md) - an alternative using new tokens.
 
 [Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_newhope.md)
 
