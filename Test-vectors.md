@@ -6,10 +6,12 @@
 "name": "arbitrary string",
 "pattern": "NN|KN|NK|KK|NX|KX|XN|IN|XK|IK|XX|IX|N|K|X",
 "dh": "25519|448",
+"hybrid": "25519|448|NewHope"
 "cipher": "AESGCM|ChaChaPoly",
 "hash": "SHA256|SHA512|BLAKE2s|BLAKE2b",
 "fail": false|true,
 "fallback": false|true,
+"fallback_pattern": "XXfallback|XXfallback+hfs"
 "init_prologue": "hex string",
 "init_psk": "hex string",
 "init_ssk": "hex string",
@@ -42,6 +44,8 @@ The following keys are optional:
 * `init_*` and `resp_*` (*except* the prologues)
 * `handshake_hash`
 * `fallback` (used for testing Noise Pipes, described below, defaults to false)
+* `fallback_pattern`
+* `hybrid`
 
 Optional keys may be null or omitted entirely. The `fail` key, if
 omitted, defaults to false. All other keys are mandatory.
@@ -95,8 +99,18 @@ the former initiator (now the responder).
 The remaining messages proceed as per a normal handshake followed by data
 transfer.
 
+If the fallback pattern name is not `XXfallback`, then the `fallback_pattern` key can be provided to specify an alternative pattern:
+
+```
+"fallback": true
+"fallback_pattern": "XXfallback+hfs"
+```
+# Hybrid Forward Secrecy
+
+The `hybrid` key specifies the name of the algorithm to use for Hybrid Forward Secrecy.
+
 # Examples
 * [cacophony](https://raw.githubusercontent.com/centromere/cacophony/master/vectors/cacophony.txt)
 * [noise-c-basic](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-basic.txt)
 * [noise-c-ssk](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-ssk.txt)
-* [noise-c-fallback](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-fallback.txt)
+* [noise-c-hybrid](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-hybrid.txt)
