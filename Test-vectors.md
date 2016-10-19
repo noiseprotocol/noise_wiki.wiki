@@ -3,8 +3,7 @@
 {
 "vectors": [
 {
-"name": "arbitrary string",
-"pattern": "NN|KN|NK|KK|NX|KX|XN|IN|XK|IK|XX|IX|N|K|X",
+"name": "arbitrary string", "NN|KN|NK|KK|NX|KX|XN|IN|XK|IK|XX|IX|N|K|X",
 "dh": "25519|448",
 "hybrid": "25519|448|NewHope"
 "cipher": "AESGCM|ChaChaPoly",
@@ -112,5 +111,5 @@ The `hybrid` key specifies the name of the algorithm to use for Hybrid Forward S
 # Examples
 * [cacophony](https://raw.githubusercontent.com/centromere/cacophony/master/vectors/cacophony.txt)
 * [noise-c-basic](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-basic.txt)
-* [noise-c-ssk](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-ssk.txt)
+* [noise-c-fallback](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-fallback.txt)
 * [noise-c-hybrid](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-hybrid.txt)
