@@ -25,3 +25,9 @@ Proposed Extensions
 [Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_newhope.md)
 
 [[Authentication-only-modes-functions-for-Noise]]
+
+Users
+------
+[WhatsApp] (https://www.whatsapp.com/security/WhatsApp-Security-Whitepaper.pdf)
+
+[WireGuard] (https://www.wireguard.io/)
