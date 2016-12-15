@@ -23,6 +23,10 @@ Proposed Extensions
 
 [[Authentication-only-modes-functions-for-Noise]]
 
+Libraries in progress
+-------
+[Python](https://github.com/anupsv/The-Noise-Protocol)
+
 Historical
 ------
 [Old Specification] (https://github.com/noiseprotocol/noise_spec/wiki) - From 2013 to mid-2014 the Noise "spec" was kept in a wiki.
