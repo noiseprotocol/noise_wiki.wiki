@@ -1,6 +1,3 @@
-
-Welcome to the Noise Developer Wiki.
-
 Developer Resources
 --------------------
 
