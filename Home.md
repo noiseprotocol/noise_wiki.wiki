@@ -26,8 +26,6 @@ Proposed Extensions
 
 [[Authentication-only-modes-functions-for-Noise]]
 
-Users
+Historical
 ------
-[WhatsApp] (https://www.whatsapp.com/security/WhatsApp-Security-Whitepaper.pdf)
-
-[WireGuard] (https://www.wireguard.io/)
+From 2013 to mid-2014 the Noise "spec" was kept in a [wiki] (https://github.com/noiseprotocol/noise_spec/wiki).
