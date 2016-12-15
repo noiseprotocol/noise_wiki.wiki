@@ -28,4 +28,4 @@ Proposed Extensions
 
 Historical
 ------
-[Old Spec] (https://github.com/noiseprotocol/noise_spec/wiki) - From 2013 to mid-2014 the Noise "spec" was kept in a wiki.
+[Old Specification] (https://github.com/noiseprotocol/noise_spec/wiki) - From 2013 to mid-2014 the Noise "spec" was kept in a wiki.
