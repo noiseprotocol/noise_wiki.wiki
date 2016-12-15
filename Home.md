@@ -26,6 +26,7 @@ Proposed Extensions
 Libraries in progress
 -------
 [Python](https://github.com/anupsv/The-Noise-Protocol)
+[Another Python Implementation](https://github.com/nnathan/noiseprotocol)
 
 Historical
 ------
