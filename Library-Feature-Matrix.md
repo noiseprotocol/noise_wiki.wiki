@@ -19,7 +19,7 @@ This document describes the features provided by various Noise implementations.
 | [Noise-C](https://github.com/rweather/noise-c) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 # [Advanced Uses](http://noiseprotocol.org/noise.html#advanced-uses)
-| Library | Channel binding | Secondary symmetric keys | Noise Pipes |
-|---------|-----------------|--------------------------|------------|
-| [cacophony](https://github.com/centromere/cacophony) | ✓ | ✓ | fallback pattern only |
-| [Noise-C](https://github.com/rweather/noise-c) | ✓ | ✓ | ✓ | 
+| Library | Channel binding | Noise Pipes |
+|---------|-----------------|------------|
+| [cacophony](https://github.com/centromere/cacophony) | ✓ | fallback pattern only |
+| [Noise-C](https://github.com/rweather/noise-c) | ✓ | ✓ | 
