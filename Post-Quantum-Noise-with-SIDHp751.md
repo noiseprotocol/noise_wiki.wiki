@@ -23,11 +23,10 @@ The paper claims that the security level is 128-bit quantum and
 192-bit classical.
 
 SIDHp751 is much closer to classical DH schemes like Curve25519 and
-Curve448 than New Hope.  SIDHp751 supports both ephemeral and static keys,
-so every Noise handshake pattern can be used.
+Curve448 than New Hope.  SIDHp751 only supports ephemeral keys for now.
 
-Note: The paper is very insistent that static public keys *must* be
-validated or the security of the system could be compromised.
+Note: the paper describes an ephemeral Diffie-Hellman key exchange.
+It is insecure to use it as is with static keys.
 
 The API is more "balanced" than New Hope, but it requires different
 keypair and shared secret generation functions on each side:
