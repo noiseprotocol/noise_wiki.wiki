@@ -29,6 +29,9 @@ Libraries in progress
 
 [Another Python Implementation](https://github.com/nnathan/noiseprotocol)
 
-Historical
+Transport layer protocol specification (draft)
+-------
+[Noise Socket](https://github.com/go-noisetls/noise_socket_spec)
+
 ------
 [Old Specification] (https://github.com/noiseprotocol/noise_spec/wiki) (from 2013 to mid-2014 the Noise "spec" was kept in a wiki)
