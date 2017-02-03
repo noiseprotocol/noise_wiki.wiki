@@ -7,6 +7,8 @@ Developer Resources
 
 [[Library Feature Matrix]] (old)
 
+[Pattern Dictionary](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
+
 Explanation
 ------------
 
@@ -17,9 +19,9 @@ Explanation
 Proposed Extensions
 -------------------
 
-[Hybrid Forward Secrecy](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_hybrid_forward_secrecy.md)
+[Hybrid Forward Secrecy](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_hybrid_forward_secrecy.md)
 
-[Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/rweather/noise_spec/blob/forward_secrecy/extensions/ext_newhope.md)
+[Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_newhope.md)
 
 [[Authentication-only-modes-functions-for-Noise]]
 
