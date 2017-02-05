@@ -3,11 +3,11 @@ Developer Resources
 
 [[Test Vectors]]
 
+[Pattern Dictionary](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
+
 [[Benchmarks]] (old)
 
 [[Library Feature Matrix]] (old)
-
-[Pattern Dictionary](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
 
 Explanation
 ------------
