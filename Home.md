@@ -35,6 +35,6 @@ Transport layer protocol specification (draft)
 -------
 [Noise Socket](https://github.com/go-noisetls/noise_socket_spec)
 
-Obsolete documents
+Old Documents
 ------
 [Old specification](https://github.com/noiseprotocol/noise_spec/wiki) (from 2013 to mid-2014 the Noise "spec" was kept in a wiki)
