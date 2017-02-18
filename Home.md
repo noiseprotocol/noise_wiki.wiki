@@ -31,6 +31,8 @@ Libraries in progress
 
 [Another Python Implementation](https://github.com/nnathan/noiseprotocol)
 
+[Another Python Implementation based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
+
 Transport layer protocol specification (draft)
 -------
 [Noise Socket](https://github.com/go-noisetls/noise_socket_spec)
