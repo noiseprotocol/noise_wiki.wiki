@@ -33,6 +33,8 @@ Libraries in progress
 
 [Another Python Implementation based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
 
+[Noise-Rust](https://github.com/sopium/noise-rust): A continuation of [screech](https://github.com/trevp/screech).
+
 Transport layer protocol specification (draft)
 -------
 [Noise Socket](https://github.com/go-noisetls/noise_socket_spec)
