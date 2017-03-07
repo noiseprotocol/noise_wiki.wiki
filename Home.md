@@ -35,6 +35,8 @@ Libraries in progress
 
 [Noise-Rust](https://github.com/sopium/noise-rust): A continuation of [screech](https://github.com/trevp/screech).
 
+[snow](https://github.com/mcginty/snow): a fork of trevp's screech with a focus on readability and not allowing developers to shoot themselves in the foot.
+
 Transport layer protocol specification (draft)
 -------
 [Noise Socket](https://github.com/go-noisetls/noise_socket_spec)
