@@ -15,18 +15,14 @@
 "init_psk": "hex string",
 "init_ssk": "hex string",
 "init_static": "hex string",
-"init_semiephemeral": "hex string",
 "init_ephemeral": "hex string",
 "init_remote_static": "hex string",
-"init_remote_semiephemeral": "hex string",
 "resp_prologue": "hex string",
 "resp_psk": "hex string",
 "resp_ssk": "hex string",
 "resp_static": "hex string",
-"resp_semiephemeral": "hex string",
 "resp_ephemeral": "hex string",
 "resp_remote_static": "hex string",
-"resp_remote_semiephemeral": "hex string",
 "handshake_hash": "hex string",
 "messages": [
 {
