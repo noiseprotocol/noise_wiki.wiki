@@ -3,7 +3,10 @@ Developer Resources
 
 [[Test Vectors]]
 
-[Pattern Dictionary](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
+[Machine-readable patterns](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
+
+[Python scripts for machine-readable patterns](https://github.com/rweather/noise_spec/tree/forward_secrecy/scripts)
+
 
 [[Benchmarks]] (old)
 
