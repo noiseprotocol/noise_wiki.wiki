@@ -27,7 +27,7 @@ Proposed Extensions
 
 Libraries in progress
 -------
-[A Python library based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
+[NoiseProto-Python: A Python library based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
 
 [Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
 
