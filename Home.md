@@ -27,13 +27,9 @@ Proposed Extensions
 
 Libraries in progress
 -------
-[Python](https://github.com/anupsv/The-Noise-Protocol)
+[A Python library based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
 
-[Another Python Implementation](https://github.com/nnathan/noiseprotocol)
-
-[Another Python Implementation based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
-
-[Noise-Rust](https://github.com/sopium/noise-rust): A continuation of [screech](https://github.com/trevp/screech).
+[Noise-Rust](https://github.com/sopium/noise-rust): A Rust library based on [screech](https://github.com/trevp/screech).
 
 Transport layer protocol specification (draft)
 -------
