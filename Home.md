@@ -36,7 +36,7 @@ Libraries in progress
 
 Transport layer protocol specification (draft)
 -------
-[Noise Socket](https://github.com/noisesocket/spec/blob/master/noise_socket.md)
+[Noise Socket](https://github.com/noisesocket/spec)
 
 Old Documents
 ------
