@@ -29,7 +29,7 @@ Libraries in progress
 -------
 [A Python library based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
 
-[Noise-Rust](https://github.com/sopium/noise-rust): A Rust library based on [screech](https://github.com/trevp/screech).
+[Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
 
 Transport layer protocol specification (draft)
 -------
