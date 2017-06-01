@@ -3,11 +3,8 @@
 {
 "vectors": [
 {
-"name": "arbitrary string", "NN|KN|NK|KK|NX|KX|XN|IN|XK|IK|XX|IX|N|K|X",
-"dh": "25519|448",
+"name": "<any valid handshake pattern name>",
 "hybrid": "25519|448|NewHope"
-"cipher": "AESGCM|ChaChaPoly",
-"hash": "SHA256|SHA512|BLAKE2s|BLAKE2b",
 "fail": false|true,
 "fallback": false|true,
 "fallback_pattern": "XXfallback|XXfallback+hfs"
