@@ -1,9 +1,26 @@
+# Introduction
+This document describes the file format used to represent test vectors for Noise.
+
+The format is JSON compliant, but it is formatted specifically to ease the implementation of alternative parsers. The [rationale for this decision](https://moderncrypto.org/mail-archive/noise/2016/000505.html) was provided by Trevor:
+
+> About JSON:  I worry about JSON files with large numbers of tests,
+> since I think streaming APIs for JSON are less common than
+> document-based APIs.  Also, I worry about someone developing for
+> embedded systems, or smartcards, or IoT or something, who doesn't have
+> JSON tools lying around.
+> 
+> Would it be reasonable to make the format JSON-compatible but more
+> restrictive, to make it easier to consume for dumb streaming parsers,
+> but still allow consumers to use JSON?  This would make it harder for
+> producing, but I think the tests will be consumed more than produced.
+> Also, these restrictions could make the tests more human-readable.
+
 # Format
 ```
 {
 "vectors": [
 {
-"name": "<any valid handshake pattern name>",
+"name": "<any valid handshake pattern name>", -- e.g. Noise_NN_25519_AESGCM_BLAKE2b
 "hybrid": "25519|448|NewHope"
 "fail": false|true,
 "fallback": false|true,
@@ -33,23 +50,23 @@
 The following keys are optional:
 * `init_*` and `resp_*` (*except* the prologues)
 * `handshake_hash`
-* `fallback` (used for testing Noise Pipes, described below, defaults to false)
+* `fallback` (used for testing Noise Pipes, described below, defaults to `false`)
 * `fallback_pattern`
 * `hybrid`
 
-Optional keys may be null or omitted entirely. The `fail` key, if
-omitted, defaults to false. All other keys are mandatory.
+Optional keys may be `null` or omitted entirely. The `fail` key, if
+omitted, defaults to `false`. All other keys are mandatory.
 
 The `handshake_hash` key specifies the expected handshake hash value
 for both parties at the end of a successful handshake.  If `fail` is
-true and the failure occurs on a handshake packet, then the
+`true` and the failure occurs on a handshake packet, then the
 `handshake_hash` key should be ignored.
 
-The messages array describes a conversation alternating between the
+The `messages` array describes a conversation alternating between the
 initiator and responder, starting with the initiator. No distinction is
-made between when the handshake begins and when it is complete. E.g.,
-if a handshake pattern has three messages in it, the responder will
-send the first non-handshake Noise message. For one-way patterns the
+made between when the handshake begins and when it is complete. For
+example, if a handshake pattern has three messages in it, the responder
+will send the first non-handshake Noise message. For one-way patterns the
 messages simply flow from the initiator to the responder.
 
 # Noise Pipes
