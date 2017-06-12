@@ -20,7 +20,8 @@ The format is JSON compliant, but it is formatted specifically to ease the imple
 {
 "vectors": [
 {
-"name": "<any valid handshake pattern name>", -- e.g. Noise_NN_25519_AESGCM_BLAKE2b
+"name": "free form description of handshake",
+"protocol_name": "<any valid handshake pattern name>", -- e.g. Noise_NN_25519_AESGCM_BLAKE2b
 "hybrid": "25519|448|NewHope"
 "fail": false|true,
 "fallback": false|true,
