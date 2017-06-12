@@ -49,6 +49,7 @@ The format is JSON compliant, but it is formatted specifically to ease the imple
 ```
 
 The following keys are optional:
+* `name`
 * `init_*` and `resp_*` (*except* the prologues)
 * `handshake_hash`
 * `fallback` (used for testing Noise Pipes, described below, defaults to `false`)
@@ -56,7 +57,8 @@ The following keys are optional:
 * `hybrid`
 
 Optional keys may be `null` or omitted entirely. The `fail` key, if
-omitted, defaults to `false`. All other keys are mandatory.
+omitted, defaults to `false`. The `name` key, if omitted, defaults to
+`protocol_name`. All other keys are mandatory.
 
 The `handshake_hash` key specifies the expected handshake hash value
 for both parties at the end of a successful handshake.  If `fail` is
