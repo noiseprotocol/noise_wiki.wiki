@@ -25,7 +25,7 @@ The format is JSON compliant, but it is formatted specifically to ease the imple
 "hybrid": "25519|448|NewHope"
 "fail": false|true,
 "fallback": false|true,
-"fallback_pattern": "XXfallback|XXfallback+hfs"
+"fallback_pattern": "<any valid handshake pattern name>",
 "init_prologue": "hex string",
 "init_psk": "hex string",
 "init_static": "hex string",
