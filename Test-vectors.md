@@ -27,12 +27,12 @@ The format is JSON compliant, but it is formatted specifically to ease the imple
 "fallback": false|true,
 "fallback_pattern": "<any valid handshake pattern name>",
 "init_prologue": "hex string",
-"init_psk": "hex string",
+"init_psks": ["hex string", ...]
 "init_static": "hex string",
 "init_ephemeral": "hex string",
 "init_remote_static": "hex string",
 "resp_prologue": "hex string",
-"resp_psk": "hex string",
+"resp_psks": ["hex string", ...]
 "resp_static": "hex string",
 "resp_ephemeral": "hex string",
 "resp_remote_static": "hex string",
@@ -58,7 +58,8 @@ The following keys are optional:
 
 Optional keys may be `null` or omitted entirely. The `fail` key, if
 omitted, defaults to `false`. The `name` key, if omitted, defaults to
-`protocol_name`. All other keys are mandatory.
+`protocol_name`. The `init_psks` and `resp_psks` keys default to an empty
+list if omitted. All other keys are mandatory.
 
 The `handshake_hash` key specifies the expected handshake hash value
 for both parties at the end of a successful handshake.  If `fail` is
