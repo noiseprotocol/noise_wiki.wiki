@@ -61,6 +61,8 @@ omitted, defaults to `false`. The `name` key, if omitted, defaults to
 `protocol_name`. The `init_psks` and `resp_psks` keys default to an empty
 list if omitted. All other keys are mandatory.
 
+PSKs are applied to the handshake in the same order specified in the vector.
+
 The `handshake_hash` key specifies the expected handshake hash value
 for both parties at the end of a successful handshake.  If `fail` is
 `true` and the failure occurs on a handshake packet, then the
