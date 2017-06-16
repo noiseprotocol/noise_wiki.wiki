@@ -127,3 +127,4 @@ The `hybrid` key specifies the name of the algorithm to use for Hybrid Forward S
 * [noise-c-basic](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-basic.txt)
 * [noise-c-fallback](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-fallback.txt)
 * [noise-c-hybrid](https://raw.githubusercontent.com/rweather/noise-c/master/tests/vector/noise-c-hybrid.txt)
+* [snow-multipsk](https://raw.githubusercontent.com/mcginty/snow/master/tests/vectors/snow-multipsk.txt)
