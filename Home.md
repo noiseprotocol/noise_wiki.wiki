@@ -17,7 +17,7 @@ Explanation
 
 [Video explanation by David Wong](https://cryptoservices.github.io/cryptography/protocols/2016/04/27/noise-protocol.html)
 
-[Stanford Security Seminar 2016](https://noiseprotocol.org/docs/noise_stanford_seminar_2016.pdf)
+[Slides from Stanford Security Seminar 2016](https://noiseprotocol.org/docs/noise_stanford_seminar_2016.pdf)
 
 Proposed Extensions
 -------------------
@@ -25,6 +25,8 @@ Proposed Extensions
 [Hybrid Forward Secrecy](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_hybrid_forward_secrecy.md)
 
 [Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_newhope.md)
+
+[Disco: Noise with Strobe] (https://github.com/mimoo/NoiseGo/blob/master/disco/specification.md)
 
 [[Authentication-only-modes-functions-for-Noise]]
 
