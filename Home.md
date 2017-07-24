@@ -26,7 +26,7 @@ Proposed Extensions
 
 [Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_newhope.md)
 
-[Disco: Noise with Strobe] (https://github.com/mimoo/NoiseGo/blob/master/disco/specification.md)
+[Disco: Noise with Strobe](https://github.com/mimoo/NoiseGo/blob/master/disco/specification.md)
 
 [[Authentication-only-modes-functions-for-Noise]]
 
