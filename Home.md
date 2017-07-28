@@ -1,16 +1,3 @@
-Developer Resources
---------------------
-
-[[Test Vectors]]
-
-[Machine-readable patterns](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
-
-[Python scripts for machine-readable patterns](https://github.com/rweather/noise_spec/tree/forward_secrecy/scripts)
-
-
-[[Benchmarks]] (old)
-
-[[Library Feature Matrix]] (old)
 
 Explanation
 ------------
@@ -39,6 +26,15 @@ NoiseSocket
 [Go library](https://github.com/go-noisesocket/noisesocket/)
 
 [Nginx module](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
+
+Developer Resources
+--------------------
+
+[[Test Vectors]]
+
+[Machine-readable patterns](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
+
+[Python scripts for machine-readable patterns](https://github.com/rweather/noise_spec/tree/forward_secrecy/scripts)
 
 Libraries in progress
 -------
