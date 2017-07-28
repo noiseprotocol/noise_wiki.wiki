@@ -38,9 +38,13 @@ Libraries in progress
 
 [Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
 
-Transport layer protocol specification (draft)
+NoiseSocket
 -------
-[Noise Socket](https://github.com/noisesocket/spec)
+[Specification](https://github.com/noisesocket/spec)
+
+[Go library](https://github.com/go-noisesocket/noisesocket/)
+
+[Nginx module](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
 
 Old Documents
 ------
