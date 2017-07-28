@@ -32,12 +32,6 @@ Proposed Extensions
 
 [[Authentication-only-modes-functions-for-Noise]]
 
-Libraries in progress
--------
-[NoiseProto-Python: A Python library based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
-
-[Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
-
 NoiseSocket
 -------
 [Specification](https://github.com/noisesocket/spec)
@@ -45,6 +39,12 @@ NoiseSocket
 [Go library](https://github.com/go-noisesocket/noisesocket/)
 
 [Nginx module](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
+
+Libraries in progress
+-------
+[NoiseProto-Python: A Python library based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
+
+[Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
 
 Old Documents
 ------
