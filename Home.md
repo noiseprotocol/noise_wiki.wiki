@@ -38,6 +38,8 @@ Developer Resources
 
 Libraries in progress
 -------
+[Noiseprotocol: Python library](https://github.com/plizonczyk/noiseprotocol)
+
 [Noise-C compiled to WebAssembly](https://github.com/nazar-pc/noise-c.wasm)
 
 [NoiseProto-Python: A Python library based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
