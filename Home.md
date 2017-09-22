@@ -34,6 +34,8 @@ Developer Resources
 
 [Machine-readable patterns](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
 
+[[Unofficial crypto algorithms list]]
+
 [Python scripts for machine-readable patterns](https://github.com/rweather/noise_spec/tree/forward_secrecy/scripts)
 
 Libraries in progress
