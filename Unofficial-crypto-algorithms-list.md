@@ -3,21 +3,21 @@ Noise currently names the following crypto algorithms: (25519, 448; ChaChaPoly, 
 
 Here we document some names which could be used for nonstandard algorithm, so that experimental use of these algorithms could use consistent names (NOTE: None of these algorithms are endorsed for use with Noise, use at your own risk).
 
-DH:
+**DH**
   * secp256k1 (used by Lightning)
   * FourQ
   * P256, P384, P521
 
-Cipher:
+**Cipher**
   * AESGCMSIV
 
-Hash:
+**Hash**
   * SHA3/256
   * SHA3/512
   * SHAKE128 (HASHLEN=32)
   * SHAKE256 (HASHLEN=64)
 
-Postquantum:
+**Postquantum**
   * NewHope
   * NewHopeSimple
   * Kyber
