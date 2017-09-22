@@ -32,9 +32,9 @@ Developer Resources
 
 [[Test Vectors]]
 
-[Machine-readable patterns](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
-
 [[Unofficial crypto algorithms list]]
+
+[Machine-readable patterns](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
 
 [Python scripts for machine-readable patterns](https://github.com/rweather/noise_spec/tree/forward_secrecy/scripts)
 
