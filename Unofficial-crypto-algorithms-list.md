@@ -10,12 +10,16 @@ Here we document some names which could be used for nonstandard algorithm, so th
 
 **Cipher**
   * AESGCMSIV
+  * Kravatte
+  * KravatteSIV
 
 **Hash**
   * SHA3/256
   * SHA3/512
   * SHAKE128 (HASHLEN=32)
   * SHAKE256 (HASHLEN=64)
+  * K12 (i.e. Kangaroo12)
+  * M14 (i.e. Marsupilami14)
 
 **Postquantum**
   * NewHope
