@@ -48,6 +48,8 @@ Libraries in progress
 
 [Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
 
+[cacophony: Haskell implementation](https://github.com/centromere/cacophony)
+
 Old Documents
 ------
 [Old specification](https://github.com/noiseprotocol/noise_spec/wiki) (from 2013 to mid-2014 the Noise "spec" was kept in a wiki)
