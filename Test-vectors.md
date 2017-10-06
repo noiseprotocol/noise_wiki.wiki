@@ -15,6 +15,8 @@ The format is JSON compliant, but it is formatted specifically to ease the imple
 > producing, but I think the tests will be consumed more than produced.
 > Also, these restrictions could make the tests more human-readable.
 
+A [python script](https://github.com/centromere/cacophony/tree/master/tools/pretty-print) is available which pretty prints JSON as outlined below.
+
 # Format
 ```
 {
