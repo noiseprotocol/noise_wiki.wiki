@@ -10,6 +10,7 @@ Here we document some names which could be used for nonstandard algorithm, so th
 
 **Cipher**
   * AESGCMSIV
+  * AESPMACSIV
   * Kravatte
   * KravatteSIV
 
