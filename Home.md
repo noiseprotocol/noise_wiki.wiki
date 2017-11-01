@@ -38,17 +38,13 @@ Developer Resources
 
 [Python scripts for machine-readable patterns](https://github.com/rweather/noise_spec/tree/forward_secrecy/scripts)
 
-Libraries in progress
+Libraries in progress (not yet on main website)
 -------
 [Noiseprotocol: Python library](https://github.com/plizonczyk/noiseprotocol)
-
-[Noise-C compiled to WebAssembly](https://github.com/nazar-pc/noise-c.wasm)
 
 [NoiseProto-Python: A Python library based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
 
 [Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
-
-[cacophony: Haskell implementation](https://github.com/centromere/cacophony)
 
 Old Documents
 ------
