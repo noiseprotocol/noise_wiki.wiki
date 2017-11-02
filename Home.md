@@ -40,7 +40,6 @@ Developer Resources
 
 Libraries in progress (not yet on main website)
 -------
-[Noiseprotocol: Python library](https://github.com/plizonczyk/noiseprotocol)
 
 [NoiseProto-Python: A Python library based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
 
