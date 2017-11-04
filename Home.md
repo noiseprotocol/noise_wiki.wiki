@@ -41,6 +41,8 @@ Developer Resources
 Libraries in progress (not yet on main website)
 -------
 
+[NoiseGo](https://github.com/mimoo/NoiseGo/tree/master/noise)
+
 [NoiseProto-Python: A Python library based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
 
 [Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
