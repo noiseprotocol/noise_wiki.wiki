@@ -34,7 +34,7 @@ Developer Resources
 
 [[Unofficial crypto algorithms list]]
 
-[NoiseCat](https://github.com/gedigi/noisecat)
+[noisecat](https://github.com/gedigi/noisecat)
 
 [Machine-readable patterns](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
 
