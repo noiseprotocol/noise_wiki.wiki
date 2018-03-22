@@ -25,7 +25,7 @@ NoiseSocket and NLS
 
 [NoiseSocket revision 1 draft for NLS](https://github.com/noiseprotocol/noisesocket_spec/output/noisesocket.pdf)
 
-[NLS revision 2 draft)(https://github.com/noiseprotocol/nls_spec/blob/rev2/output/nls.pdf)
+[NLS revision 2 draft](https://github.com/noiseprotocol/nls_spec/blob/rev2/output/nls.pdf)
 
 [Go library for revision 0](https://github.com/go-noisesocket/noisesocket/)
 
