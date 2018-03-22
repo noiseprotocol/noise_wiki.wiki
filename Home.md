@@ -14,7 +14,7 @@ NoiseSocket and NLS
 Developer Resources
 --------------------
 
-[[Test Vectors]]
+[[Test vectors]]
 
 [[Unofficial crypto algorithms list]]
 
@@ -29,8 +29,6 @@ Libraries in progress (not yet on main website)
 [Noise.NET](https://github.com/Metalnem/noise)
 
 [NoiseGo](https://github.com/mimoo/NoiseGo/tree/master/noise)
-
-[NoiseProto-Python: A Python library based on ctypes](https://github.com/jhwgh1968/noiseproto-python)
 
 [Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
 
@@ -52,7 +50,6 @@ Proposed Extensions
 
 [Disco: Noise with Strobe](https://github.com/mimoo/NoiseGo/blob/master/disco/specification.md)
 
-[[Authentication-only-modes-functions-for-Noise]]
 
 Old Documents
 ------
