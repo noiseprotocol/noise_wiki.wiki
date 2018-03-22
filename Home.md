@@ -27,9 +27,9 @@ NoiseSocket and NLS
 
 [NLS revision 2 draft](https://github.com/noiseprotocol/nls_spec/blob/rev2/output/nls.pdf)
 
-[Go library for revision 0](https://github.com/go-noisesocket/noisesocket/)
+[Go library for NoiseSocket revision 0](https://github.com/go-noisesocket/noisesocket/)
 
-[Nginx module for revision 0](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
+[Nginx module for NoiseSocket revision 0](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
 
 Developer Resources
 --------------------
