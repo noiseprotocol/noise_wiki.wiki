@@ -42,6 +42,7 @@ Developer Resources
 
 Libraries in progress (not yet on main website)
 -------
+[Noise.NET](https://github.com/Metalnem/noise)
 
 [NoiseGo](https://github.com/mimoo/NoiseGo/tree/master/noise)
 
