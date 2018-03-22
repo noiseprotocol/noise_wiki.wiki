@@ -23,7 +23,7 @@ NoiseSocket
 -------
 [Specification](https://github.com/noisesocket/spec)
 
-[Revision 1 draft for NLS](https://github.com/noiseprotocol/noisesocket_spec/output/noisesocket.pdf)
+[Spec draft for NLS](https://github.com/noiseprotocol/noisesocket_spec/output/noisesocket.pdf)
 
 [Go library](https://github.com/go-noisesocket/noisesocket/)
 
