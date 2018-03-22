@@ -21,13 +21,15 @@ Proposed Extensions
 
 NoiseSocket
 -------
-[Specification](https://github.com/noisesocket/spec)
+[NoiseSocket revision 0 spec](https://github.com/noisesocket/spec)
 
-[Spec draft for NLS](https://github.com/noiseprotocol/noisesocket_spec/output/noisesocket.pdf)
+[NoiseSocket revision 1 draft (for NLS)](https://github.com/noiseprotocol/noisesocket_spec/output/noisesocket.pdf)
 
-[Go library](https://github.com/go-noisesocket/noisesocket/)
+[NLS revision 2 draft)(https://github.com/noiseprotocol/nls_spec/blob/rev2/output/nls.pdf)
 
-[Nginx module](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
+[Go library for revision 0](https://github.com/go-noisesocket/noisesocket/)
+
+[Nginx module for revision 0](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
 
 Developer Resources
 --------------------
