@@ -23,6 +23,8 @@ NoiseSocket
 -------
 [Specification](https://github.com/noisesocket/spec)
 
+[Revision 1 draft for NLS](https://github.com/noiseprotocol/noisesocket_spec/output/noisesocket.pdf)
+
 [Go library](https://github.com/go-noisesocket/noisesocket/)
 
 [Nginx module](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
