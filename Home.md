@@ -28,6 +28,8 @@ Libraries in progress (not yet on main website)
 -------
 [NoiseGo](https://github.com/mimoo/NoiseGo/tree/master/noise)
 
+[noise-ruby](https://github.com/Yamaguchi/noise)
+
 [Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
 
 Explanation
