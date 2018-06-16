@@ -41,7 +41,7 @@ Explanation
 Proposed Extensions
 -------------------
 
-[Spectemplate](https://github.com/noiseprotocol/spectemplate) and [Spectools](https://github.com/noiseprotocol/spectools)
+[spectemplate](https://github.com/noiseprotocol/spectemplate) and [spectools](https://github.com/noiseprotocol/spectools) - use these to write extensions
 
 [Hybrid Forward Secrecy](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_hybrid_forward_secrecy.md)
 
