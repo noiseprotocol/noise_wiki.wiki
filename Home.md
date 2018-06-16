@@ -41,6 +41,8 @@ Explanation
 Proposed Extensions
 -------------------
 
+[Spectemplate](https://github.com/noiseprotocol/spectemplate) and [Spectools](https://github.com/noiseprotocol/spectools)
+
 [Hybrid Forward Secrecy](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_hybrid_forward_secrecy.md)
 
 [Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_newhope.md)
