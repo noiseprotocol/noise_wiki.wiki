@@ -18,7 +18,7 @@ Developer Resources
 
 [[Unofficial crypto algorithms list]]
 
-[Noise-gen] (https://github.com/justincormack/noise-gen) - Tool to generate Noise handshake patterns
+[Noise-gen](https://github.com/justincormack/noise-gen) - Tool to generate Noise handshake patterns
 
 [Noise Explorer](https://noiseexplorer.com) - Tool to analyze Noise handshake patterns
 
