@@ -18,11 +18,11 @@ Developer Resources
 
 [[Unofficial crypto algorithms list]]
 
+[Noise-gen] (https://github.com/justincormack/noise-gen) - Tool to generate Noise handshake patterns
+
+[Noise Explorer](https://noiseexplorer.com) - Tool to analyze Noise handshake patterns
+
 [noisecat](https://github.com/gedigi/noisecat)
-
-[Machine-readable patterns](https://github.com/noiseprotocol/noise_spec/tree/master/patterns)
-
-[Python scripts for machine-readable patterns](https://github.com/rweather/noise_spec/tree/forward_secrecy/scripts)
 
 Libraries in progress (not yet on main website)
 -------
