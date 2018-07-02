@@ -13,7 +13,6 @@ NoiseSocket and NLS
 
 Developer Resources
 --------------------
-
 [[Test vectors]]
 
 [[Unofficial crypto algorithms list]]
@@ -24,14 +23,6 @@ Developer Resources
 
 [noisecat](https://github.com/gedigi/noisecat)
 
-Libraries in progress (not yet on main website)
--------
-[NoiseGo](https://github.com/mimoo/NoiseGo/tree/master/noise)
-
-[noise-ruby](https://github.com/Yamaguchi/noise)
-
-[Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
-
 Explanation
 ------------
 [Presentation at Real World Crypto 2018 by Trevor Perrin](https://www.youtube.com/watch?v=3gipxdJ22iM)
@@ -40,7 +31,6 @@ Explanation
 
 Proposed Extensions
 -------------------
-
 [spectemplate](https://github.com/noiseprotocol/spectemplate) and [spectools](https://github.com/noiseprotocol/spectools) - use these to write extensions
 
 [Hybrid Forward Secrecy](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_hybrid_forward_secrecy.md)
@@ -51,6 +41,13 @@ Proposed Extensions
 
 [Disco: Noise with Strobe](https://github.com/mimoo/NoiseGo/blob/master/disco/specification.md)
 
+Libraries in progress (not yet on main website)
+-------
+[NoiseGo](https://github.com/mimoo/NoiseGo/tree/master/noise)
+
+[noise-ruby](https://github.com/Yamaguchi/noise)
+
+[Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
 
 Old Documents
 ------
