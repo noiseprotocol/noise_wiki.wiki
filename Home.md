@@ -33,6 +33,8 @@ Proposed Extensions
 -------------------
 [spectemplate](https://github.com/noiseprotocol/spectemplate) and [spectools](https://github.com/noiseprotocol/spectools) - use these to write extensions
 
+[Additional Symmetric Keys](https://github.com/rot256/noise-extension-ask/raw/f392d5e7aa48501c4e41b58ecf58ee8a077128d6/output/ask.pdf)
+
 [Hybrid Forward Secrecy](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_hybrid_forward_secrecy.md)
 
 [Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_newhope.md)
