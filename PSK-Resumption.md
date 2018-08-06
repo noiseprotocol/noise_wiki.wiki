@@ -1,7 +1,7 @@
 
 # Description
 
-Uses the [[Additional Symmetric Keys]] mechanism to derive resumption PSKs.
+Proposed extension that uses the [[Additional Symmetric Keys]] mechanism to derive resumption PSKs.
 
 # Documents
 
