@@ -1,6 +1,6 @@
 # Description
 
-Options for using sponge/duplex/permutation crypto like Strobe/Disco; and non-HMAC hashing.
+Options for using sponge/duplex/permutation crypto like Strobe/Disco; non-HMAC hashing; and reducing hashing by combining the KDF and transcript-hashing chains, and perhaps coalescing multiple hash inputs per hash block.
 
 # Status
 
