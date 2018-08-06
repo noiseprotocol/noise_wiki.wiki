@@ -18,7 +18,7 @@ None
 
 # References (newest first)
 
-None
+https://moderncrypto.org/mail-archive/noise/2018/001546.html
 
 # Code
 
