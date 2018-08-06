@@ -1,6 +1,6 @@
 # Description
 
-Proposed extension: New naming syntax and modifiers for creating handshake patterns using signatures, KEM, multiple DH algorithms, and mixtures thereof.
+Proposed extension: New naming syntax and modifiers for handshake patterns using signatures, KEMs, multiple DH algorithms, and mixtures thereof.
 
 # Documents
 
@@ -15,4 +15,3 @@ None
 https://moderncrypto.org/mail-archive/noise/2018/001793.html
 
 https://moderncrypto.org/mail-archive/noise/2018/001713.html
-
