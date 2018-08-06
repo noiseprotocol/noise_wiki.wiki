@@ -1,19 +1,17 @@
 
-# PSK Resumption (Proposed Extension)
-
-## Description
+# Description
 
 Uses the [[Additional Symmetric Keys]] mechanism to derive resumption PSKs.
 
-## Documents
+# Documents
 
 TBD
 
-## Dependencies
+# Dependencies
 
 [[Additional Symmetric Keys]] and [[Additional Hashing]]
 
-## References (newest first)
+# References (newest first)
 
 https://moderncrypto.org/mail-archive/noise/2018/001713.html
 
