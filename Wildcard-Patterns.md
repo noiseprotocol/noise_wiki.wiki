@@ -4,7 +4,7 @@ Modifiers to replace Noise's traditional, rigidly-specified keys and algorithms 
 
 # Status
 
-Hasn't received much thought, probably should follow after [[Multi-algorithm patterns] as this is more likely to be useful with signatures than DH.
+A relatively new idea that hasn't received much thought.  Probably should follow after [[Multi-algorithm patterns]] as this is more likely to be useful with signatures than DH.
 
 # Documents
 
