@@ -1,7 +1,7 @@
 
 # Description
 
-Proposed extension that uses short-lived static public keys signed by an Offline Signing Key for 0-RTT encryption, for improved security versus 0-RTT encryption to a long-lived static public key.
+Using short-lived static public keys signed by an Offline Signing Key for 0-RTT encryption, for improved security versus 0-RTT encryption to a long-lived static public key.
 
 # Documents
 
