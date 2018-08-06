@@ -19,3 +19,5 @@ TBD
 
 https://moderncrypto.org/mail-archive/noise/2018/001758.html
 
+https://moderncrypto.org/mail-archive/noise/2017/001215.html
+
