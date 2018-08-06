@@ -2,13 +2,11 @@
 # Developer Resources
 [[Test vectors]]
 
-[[Unofficial crypto algorithms list]]
+[[Unofficial Crypto Algorithms List]]
 
 [noise-gen](https://github.com/justincormack/noise-gen) - generates handshake patterns
 
 [Noise Explorer](https://noiseexplorer.com) - analyzes handshake patterns
-
-[noisecat](https://github.com/gedigi/noisecat)
 
 # Explanation
 [Presentation at Real World Crypto 2018 by Trevor Perrin](https://www.youtube.com/watch?v=3gipxdJ22iM)
@@ -46,13 +44,15 @@
 
  * [[NLS]]
 
-Libraries in progress (not yet on main website)
+Libraries and tools in progress (not yet on main website)
 -------
 [NoiseGo](https://github.com/mimoo/NoiseGo/tree/master/noise)
 
 [noise-ruby](https://github.com/Yamaguchi/noise)
 
 [Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
+
+[noisecat](https://github.com/gedigi/noisecat)
 
 Old Documents
 ------
