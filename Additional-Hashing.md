@@ -12,4 +12,6 @@ None
 
 # References (newest first)
 
-https://moderncrypto.org/mail-archive/noise/2018/001792.html
+https://moderncrypto.org/mail-archive/noise/2018/001758.html
+
+https://moderncrypto.org/mail-archive/noise/2018/001610.html
