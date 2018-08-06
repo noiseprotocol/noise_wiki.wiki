@@ -1,6 +1,5 @@
 
-NoiseSocket and NLS
--------
+# NoiseSocket and NLS
 [NoiseSocket revision 1 spec](https://github.com/noisesocket/spec)
 
 [NoiseSocket revision 2 draft for NLS](https://github.com/noiseprotocol/noisesocket_spec/blob/master/output/noisesocket.pdf)
@@ -11,8 +10,7 @@ NoiseSocket and NLS
 
 [Nginx module for NoiseSocket revision 0](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
 
-Developer Resources
---------------------
+# Developer Resources
 [[Test vectors]]
 
 [[Unofficial crypto algorithms list]]
@@ -23,23 +21,51 @@ Developer Resources
 
 [noisecat](https://github.com/gedigi/noisecat)
 
-Explanation
-------------
+# Explanation
 [Presentation at Real World Crypto 2018 by Trevor Perrin](https://www.youtube.com/watch?v=3gipxdJ22iM)
 
 [Video explanation by David Wong](https://cryptoservices.github.io/cryptography/protocols/2016/04/27/noise-protocol.html)
 
-Proposed Extensions
--------------------
+# Proposed Extensions
 [spectemplate](https://github.com/noiseprotocol/spectemplate) and [spectools](https://github.com/noiseprotocol/spectools) - use these to write extensions
 
+## Symmetric Crypto
+
+[[Additional Symmetric Keys]]
+
+[[Additional Hashing]]
+
+[[Symmetric-Crypto Overhaul]]
+
+## Advanced 0-RTT
+
+[[PSK Resumption]]
+
+[[Short-lived Statics with Offline Signing Keys]]
+
+## New Patterns
+
+[[Static-Static DH Patterns]]
+
+[[Multi-Algorithm Patterns]]
+
+[[Wildcard Patterns]]
+
+
+Framing and Negotiation
+------------------------
+NoiseSocket
+ - Adds framing headers and plaintext-padding for Noise over
+stream-based transports
+
+NLS
+ - Combines the "NoiseLingo" protobuf-based negotiation language with
+NoiseSocket to form "NoiseLingoSocket", plus default NLS profiles
+(NoiseLink and NoiseBox variants)
+ - depends on: NoiseSocket
+
+
 [Additional Symmetric Keys](https://github.com/rot256/noise-extension-ask/raw/f392d5e7aa48501c4e41b58ecf58ee8a077128d6/output/ask.pdf)
-
-[Hybrid Forward Secrecy](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_hybrid_forward_secrecy.md)
-
-[Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_newhope.md)
-
-[Hybrid Forward Secrecy with Kyber](https://github.com/rweather/noise_spec/blob/kyber/extensions/ext_kyber.md)
 
 [Disco: Noise with Strobe](https://github.com/mimoo/NoiseGo/blob/master/disco/specification.md)
 
