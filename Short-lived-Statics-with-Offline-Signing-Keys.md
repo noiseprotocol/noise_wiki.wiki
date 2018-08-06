@@ -1,18 +1,16 @@
 
-# Short-lived Statics with Offline Signing Keys (Proposed Extension)
+# Description
 
-## Description
+Proposed extension that uses short-lived static public keys signed by an Offline Signing Key for 0-RTT encryption, for improved security versus 0-RTT encryption to a long-lived static public key.
 
-Uses short-lived static public keys signed by an Offline Signing Key for 0-RTT encryption, for improved security compared to 0-RTT encryption to a long-lived static public key.
-
-## Documents
+# Documents
 
 TBD
 
-## Dependencies
+# Dependencies
 
 [[Additional Hashing]]
 
-## References (newest first)
+# References (newest first)
 
 https://moderncrypto.org/mail-archive/noise/2018/001792.html
