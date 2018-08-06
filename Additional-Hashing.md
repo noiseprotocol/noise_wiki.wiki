@@ -1,6 +1,6 @@
 # Description
 
-Proposed extension:  Enables applications to hash additional inputs during handshakes.
+Enable applications to hash additional inputs during handshakes.
 
 # Documents
 
