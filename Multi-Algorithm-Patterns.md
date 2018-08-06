@@ -15,3 +15,11 @@ None
 https://moderncrypto.org/mail-archive/noise/2018/001793.html
 
 https://moderncrypto.org/mail-archive/noise/2018/001713.html
+
+# Older Documents
+
+[Hybrid Forward Secrecy](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_hybrid_forward_secrecy.md)
+
+[Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_newhope.md)
+
+[Hybrid Forward Secrecy with Kyber](https://github.com/rweather/noise_spec/blob/kyber/extensions/ext_kyber.md)
