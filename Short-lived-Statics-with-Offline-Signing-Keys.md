@@ -3,6 +3,10 @@
 
 Using short-lived static public keys signed by an Offline Signing Key for 0-RTT encryption, for improved security versus 0-RTT encryption to a long-lived static public key.
 
+# Status
+
+Awaiting [[Additional Hashing]], then should be fairly easy.
+
 # Documents
 
 TBD
