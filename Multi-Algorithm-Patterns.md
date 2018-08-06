@@ -1,6 +1,10 @@
 # Description
 
-Proposed extension: New naming syntax and modifiers for handshake patterns using signatures, KEMs, multiple DH algorithms, and mixtures thereof.
+New naming syntax and modifiers for handshake patterns using signatures, KEMs, multiple DH algorithms, and mixtures thereof.
+
+# Status
+
+Still in a brainstorming phase while we consider different approaches.  Earlier we considered simpler approaches just to tackle the "hybrid forward secrecy" case, but more recent proposals have been more general and ambitious.
 
 # Documents
 
