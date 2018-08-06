@@ -16,6 +16,8 @@ https://moderncrypto.org/mail-archive/noise/2018/001793.html
 
 https://moderncrypto.org/mail-archive/noise/2018/001713.html
 
+https://moderncrypto.org/mail-archive/noise/2018/001499.html
+
 # Older Documents
 
 [Hybrid Forward Secrecy](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_hybrid_forward_secrecy.md)
