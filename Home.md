@@ -1,15 +1,4 @@
 
-# NoiseSocket and NLS
-[NoiseSocket revision 1 spec](https://github.com/noisesocket/spec)
-
-[NoiseSocket revision 2 draft for NLS](https://github.com/noiseprotocol/noisesocket_spec/blob/master/output/noisesocket.pdf)
-
-[NLS revision 2 draft](https://github.com/noiseprotocol/nls_spec/blob/rev2/output/nls.pdf)
-
-[Go library for NoiseSocket revision 0](https://github.com/go-noisesocket/noisesocket/)
-
-[Nginx module for NoiseSocket revision 0](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
-
 # Developer Resources
 [[Test vectors]]
 
