@@ -1,6 +1,6 @@
 # Description
 
-Proposed extension: Modifiers for adding and removing the "ss" token from handshake patterns.
+Modifiers for adding and removing the "ss" token from handshake patterns.
 
 # Documents
 
@@ -13,3 +13,5 @@ None
 # References (newest first)
 
 https://moderncrypto.org/mail-archive/noise/2018/001822.html
+
+https://moderncrypto.org/mail-archive/noise/2018/001718.html
