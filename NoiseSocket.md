@@ -15,3 +15,9 @@ None
 # References (newest first)
 
 None
+
+# Code
+
+[Go library for NoiseSocket revision 0](https://github.com/go-noisesocket/noisesocket/)
+
+[Nginx module for NoiseSocket revision 0](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
