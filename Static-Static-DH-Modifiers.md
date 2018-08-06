@@ -1,18 +1,15 @@
+# Description
 
-# Static-Static DH Modifiers
+Proposed extension: Modifiers for adding and removing the "ss" token from handshake patterns.
 
-## Description
-
-Modifiers for adding and removing the "ss" token from handshake patterns.
-
-## Documents
+# Documents
 
 TBD
 
-## Dependencies
+# Dependencies
 
 None
 
-## References (newest first)
+# References (newest first)
 
 https://moderncrypto.org/mail-archive/noise/2018/001822.html
