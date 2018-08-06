@@ -1,6 +1,6 @@
 # Description
 
-Proposed extension:  NoiseSocket adds framing headers and plaintext-padding for Noise over stream-based transports.
+NoiseSocket adds framing headers and plaintext-padding for Noise-based protocols over stream-based transports (like TCP).
 
 # Status
 
