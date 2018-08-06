@@ -29,7 +29,7 @@
 # Proposed Extensions
 [spectemplate](https://github.com/noiseprotocol/spectemplate) and [spectools](https://github.com/noiseprotocol/spectools) - use these to write extensions
 
-Symmetric Crypto
+**Symmetric Crypto:**
 
  * [[Additional Symmetric Keys]]
 
@@ -37,13 +37,13 @@ Symmetric Crypto
 
  * [[Symmetric-Crypto Overhaul]]
 
-Advanced 0-RTT
+**Advanced 0-RTT:**
 
  * [[PSK Resumption]]
 
  * [[Short-lived Statics with Offline Signing Keys]]
 
-New Patterns
+**New Patterns:**
 
  * [[Static-Static DH Modifiers]]
 
@@ -51,7 +51,7 @@ New Patterns
 
  * [[Wildcard Patterns]]
 
-Framing and Negotiation
+**Framing and Negotiation:**
 
  * [[NoiseSocket]]
 
