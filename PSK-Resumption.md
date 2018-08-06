@@ -3,6 +3,10 @@
 
 Proposed extension that uses the [[Additional Symmetric Keys]] mechanism to derive resumption PSKs.
 
+# Status
+
+Awaiting completion of ASK mechanism, then should be fairly easy.
+
 # Documents
 
 TBD
