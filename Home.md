@@ -29,45 +29,33 @@
 # Proposed Extensions
 [spectemplate](https://github.com/noiseprotocol/spectemplate) and [spectools](https://github.com/noiseprotocol/spectools) - use these to write extensions
 
-## Symmetric Crypto
+Symmetric Crypto
 
-[[Additional Symmetric Keys]]
+ * [[Additional Symmetric Keys]]
 
-[[Additional Hashing]]
+ * [[Additional Hashing]]
 
-[[Symmetric-Crypto Overhaul]]
+ * [[Symmetric-Crypto Overhaul]]
 
-## Advanced 0-RTT
+Advanced 0-RTT
 
-[[PSK Resumption]]
+ * [[PSK Resumption]]
 
-[[Short-lived Statics with Offline Signing Keys]]
+ * [[Short-lived Statics with Offline Signing Keys]]
 
-## New Patterns
+New Patterns
 
-[[Static-Static DH Patterns]]
+ * [[Static-Static DH Modifiers]]
 
-[[Multi-Algorithm Patterns]]
+ * [[Multi-Algorithm Patterns]]
 
-[[Wildcard Patterns]]
-
+ * [[Wildcard Patterns]]
 
 Framing and Negotiation
-------------------------
-NoiseSocket
- - Adds framing headers and plaintext-padding for Noise over
-stream-based transports
 
-NLS
- - Combines the "NoiseLingo" protobuf-based negotiation language with
-NoiseSocket to form "NoiseLingoSocket", plus default NLS profiles
-(NoiseLink and NoiseBox variants)
- - depends on: NoiseSocket
+ * [[NoiseSocket]]
 
-
-[Additional Symmetric Keys](https://github.com/rot256/noise-extension-ask/raw/f392d5e7aa48501c4e41b58ecf58ee8a077128d6/output/ask.pdf)
-
-[Disco: Noise with Strobe](https://github.com/mimoo/NoiseGo/blob/master/disco/specification.md)
+ * [[NLS]]
 
 Libraries in progress (not yet on main website)
 -------
