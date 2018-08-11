@@ -25,3 +25,5 @@ https://moderncrypto.org/mail-archive/noise/2018/001546.html
 [Go library for NoiseSocket revision 0](https://github.com/go-noisesocket/noisesocket/)
 
 [Nginx module for NoiseSocket revision 0](https://github.com/VirgilSecurity/virgil-nginx-noise-socket)
+
+[C# library for NoiseSocket revision 2 draft](https://github.com/metalnem/noisesocket)
