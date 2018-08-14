@@ -8,7 +8,7 @@ Still discussing different mechanisms.
 
 # Documents
 
-[Additional Symmetric Keys]((https://github.com/rot256/noise-extension-ask/raw/master/output/ask.pdf)
+[Additional Symmetric Keys](https://github.com/rot256/noise-extension-ask/raw/master/output/ask.pdf)
 
 # Dependencies
 
