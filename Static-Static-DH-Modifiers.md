@@ -4,7 +4,7 @@ Modifiers for adding and removing the "ss" token from handshake patterns.
 
 # Documents
 
-TBD
+https://gist.github.com/justincormack/9cb0c2339739c46de009288f10236f92
 
 # Dependencies
 
