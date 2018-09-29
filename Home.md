@@ -12,7 +12,7 @@
 
 [Noise Explorer](https://noiseexplorer.com) - analyzes handshake patterns
 
-# Proposed Extensions
+# Proposed Extensions and Spec Updates
 [spectemplate](https://github.com/noiseprotocol/spectemplate) and [spectools](https://github.com/noiseprotocol/spectools) - use these to write extensions
 
 **Symmetric Crypto**
@@ -42,6 +42,10 @@
  * [[NoiseSocket]]
 
  * [[NLS]]
+
+**Noise Core Specification**
+
+ * [[Rev35]]
 
 Libraries and tools in progress (not yet on main website)
 -------
