@@ -53,11 +53,11 @@ Libraries and tools in progress (not yet on main website)
 
 [noise-ruby](https://github.com/Yamaguchi/noise)
 
-[Noise-Rust: Another Rust library](https://github.com/sopium/noise-rust)
+[Noise-Rust](https://github.com/sopium/noise-rust) - Another Rust library
 
 [noisecat](https://github.com/gedigi/noisecat)
 
-[enoise: An Erlang implementation](https://github.com/aeternity/enoise)
+[enoise](https://github.com/aeternity/enoise) - An Erlang implementation
 
 [Noise.framework](https://github.com/OuterCorner/Noise) - An Objective-C/Swift wrapper around [noise-c](https://github.com/rweather/noise-c)
 
