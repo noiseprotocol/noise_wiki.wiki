@@ -4,7 +4,7 @@ Options for using sponge/duplex/permutation crypto like Strobe/Disco; non-HMAC h
 
 # Status
 
-Awaiting some more proposals, Trevor to generate one soon.
+Current proposals center on "Stateful Hash Object" API, see references below.
 
 # Documents
 
@@ -15,6 +15,10 @@ Awaiting some more proposals, Trevor to generate one soon.
 None
 
 # References (newest first)
+
+https://moderncrypto.org/mail-archive/noise/2018/001862.html
+
+https://moderncrypto.org/mail-archive/noise/2018/001876.html
 
 https://moderncrypto.org/mail-archive/noise/2018/001484.html
 
