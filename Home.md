@@ -17,11 +17,11 @@
 
 **Symmetric Crypto**
 
+ * [[Symmetric-Crypto Overhaul]]
+
  * [[Additional Symmetric Keys]]
 
  * [[Additional Hashing]]
-
- * [[Symmetric-Crypto Overhaul]]
 
 **Advanced 0-RTT**
 
