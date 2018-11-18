@@ -33,6 +33,8 @@
 
  * [[Static-Static DH Modifiers]]
 
+ * [[Hybrid Forward Secrecy]]
+
  * [[Multi-Algorithm Patterns]]
 
  * [[Wildcard Patterns]]
