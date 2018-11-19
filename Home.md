@@ -31,9 +31,9 @@
 
 **New Patterns**
 
- * [[Static-Static DH Modifiers]]
+ * [[Static-Static DH Modifiers]] (extension spec in progress)
 
- * [[Hybrid Forward Secrecy]]
+ * [[Hybrid Forward Secrecy]] (extension spec in progress)
 
  * [[Multi-Algorithm Patterns]]
 
@@ -41,9 +41,9 @@
 
 **Framing and Negotiation**
 
- * [[NoiseSocket]]
+ * [[NoiseSocket]] (extension spec in progress)
 
- * [[NLS]]
+ * [[NLS]] (extension spec in progress)
 
 **Noise Core Specification**
 
