@@ -2,6 +2,10 @@
 
 Modifiers for adding and removing the "ss" token from handshake patterns.
 
+# Status
+
+An unofficial/unstable spec exists.
+
 # Documents
 
 https://github.com/noiseprotocol/noise_ss_spec/blob/master/output/noise_ss.pdf
