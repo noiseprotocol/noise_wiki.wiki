@@ -6,8 +6,6 @@ Modifiers for adding and removing the "ss" token from handshake patterns.
 
 https://github.com/noiseprotocol/noise_ss_spec/blob/master/output/noise_ss.pdf
 
-https://gist.github.com/justincormack/9cb0c2339739c46de009288f10236f92
-
 # Dependencies
 
 None
@@ -19,3 +17,7 @@ https://moderncrypto.org/mail-archive/noise/2018/001827.html
 https://moderncrypto.org/mail-archive/noise/2018/001822.html
 
 https://moderncrypto.org/mail-archive/noise/2018/001718.html
+
+# Older documents
+
+https://gist.github.com/justincormack/9cb0c2339739c46de009288f10236f92
