@@ -12,11 +12,17 @@ This document describes the features provided by various Noise implementations.
 | [cacophony](https://github.com/centromere/cacophony) | ✓ |
 | [Noise-C](https://github.com/rweather/noise-c) | ✓ |
 
-# [Patterns](http://noiseprotocol.org/noise.html#handshake-patterns)
-| Library | NN | KN | NK | KK | NX | KX | XN | IN | XK | IK | XX | IX | N | K | X |
-|---------|----|----|----|----|----|----|----|----|----|----|----|----|---|---|---|
-| [cacophony](https://github.com/centromere/cacophony) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [Noise-C](https://github.com/rweather/noise-c) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+# [One-way Patterns](http://noiseprotocol.org/noise.html#one-way-handshake-patterns)
+| Library | N | K | X |
+|---------|---|---|---|
+| [cacophony](https://github.com/centromere/cacophony) | ✓ | ✓ | ✓ |
+| [Noise-C](https://github.com/rweather/noise-c) | ✓ | ✓ | ✓ |
+
+# [Fundamental Patterns](http://noiseprotocol.org/noise.html#interactive-handshake-patterns-fundamental)
+| Library | NN | KN | NK | KK | NX | KX | XN | IN | XK | IK | XX | IX |
+|---------|----|----|----|----|----|----|----|----|----|----|----|----|
+| [cacophony](https://github.com/centromere/cacophony) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Noise-C](https://github.com/rweather/noise-c) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 # [Advanced Uses](http://noiseprotocol.org/noise.html#advanced-uses)
 | Library | Channel binding | Noise Pipes |
