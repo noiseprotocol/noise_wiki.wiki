@@ -4,17 +4,21 @@ New naming syntax and modifiers for handshake patterns using signatures, KEMs, m
 
 # Status
 
-Still in a brainstorming phase while we consider different approaches.  Earlier we considered simpler approaches just to tackle the "hybrid forward secrecy" case, but more recent proposals have been more general and ambitious.
+We're tackling the simple use case of signatures first.
 
 # Documents
 
-TBD
+Signatures: https://github.com/noiseprotocol/noise_sig_spec/blob/master/output/noise_sig.pdf
 
 # Dependencies
 
 None
 
 # References (newest first)
+
+https://moderncrypto.org/mail-archive/noise/2018/001887.html
+
+https://moderncrypto.org/mail-archive/noise/2018/001845.html
 
 https://moderncrypto.org/mail-archive/noise/2018/001793.html
 
