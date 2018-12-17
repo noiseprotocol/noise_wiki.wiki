@@ -35,7 +35,7 @@
 
  * [[Hybrid Forward Secrecy]] (extension spec in progress)
 
- * [[Multi-Algorithm Patterns]]
+ * [[Multi-Algorithm Patterns]] (extension spec in progress for signatures)
 
  * [[Wildcard Patterns]]
 
