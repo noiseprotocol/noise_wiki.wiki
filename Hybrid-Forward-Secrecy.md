@@ -25,6 +25,6 @@ https://moderncrypto.org/mail-archive/noise/2018/001874.html
 
 [Hybrid Forward Secrecy](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_hybrid_forward_secrecy.md)
 
-[Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/noiseprotocol/noise_spec/blob/master/extensions/ext_newhope.md)
+[Using the Post-Quantum New Hope Algorithm with Noise](https://github.com/noiseprotocol/noise_spec/blob/41d478d3dd97d77a6695f4d6cf6283e2830e9ca6/extensions/ext_hybrid_forward_secrecy.md)
 
 [Hybrid Forward Secrecy with Kyber](https://github.com/rweather/noise_spec/blob/kyber/extensions/ext_kyber.md)
