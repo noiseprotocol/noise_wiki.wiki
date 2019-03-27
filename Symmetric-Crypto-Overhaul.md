@@ -10,7 +10,7 @@ Current proposals center on "Stateful Hash Object" API, see references below.
 
 [SHO](https://github.com/noiseprotocol/sho_spec/blob/master/output/sho.pdf)
 
-[Disco: Noise with Strobe](https://github.com/mimoo/NoiseGo/blob/master/disco/specification.md)
+[Disco: Noise with Strobe](https://www.discocrypto.com)
 
 # Dependencies
 
