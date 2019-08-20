@@ -51,6 +51,8 @@
 
 Libraries and tools in progress (not yet on main website)
 -------
+[Nyquist] (https://gitlab.com/yawning/nyquist) - Another Go library
+
 [Dissononce](https://github.com/tgalal/dissononce) - Another Python library
 
 [NoiseGo](https://github.com/mimoo/NoiseGo/tree/master/noise)
