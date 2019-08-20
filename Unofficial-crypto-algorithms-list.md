@@ -9,6 +9,7 @@ Here we document some names which could be used for nonstandard algorithms, so t
   * P256, P384, P521
 
 **Cipher**
+  * DeoxysII (used by Nyquist)
   * AESGCMSIV
   * AESPMACSIV
   * Kravatte
