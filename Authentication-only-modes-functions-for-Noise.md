@@ -1,4 +1,4 @@
-An authentication-only protocol is more suitable in certain environments such as industrial control systems using private networks. In these systems, all parties communicating are well known and encrypting traffic or identity information is disadvantageous as NSM or IDS software is unable to monitor anything below the TCP layer.
+An authentication-only protocol is more suitable in certain environments such as industrial control systems using private networks. In these systems, all parties communicating are well known and encrypting traffic or identity information is disadvantageous as NSM or IDS software is unable to monitor any TCP payload.
 
 Some alternate definitions for ENCRYPT and DECRYPT are provided below for documentation in the event that Noise ever incorporates these modes in the core specification.
 
