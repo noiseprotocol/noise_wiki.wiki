@@ -67,7 +67,7 @@ Libraries and tools in progress (not yet on main website)
 
 [Noise.framework](https://github.com/OuterCorner/Noise) - An Objective-C/Swift wrapper around [noise-c](https://github.com/rweather/noise-c)
 
-[racket-salty-crypto/noise-protocol](https://github.com/tonyg/racket-salty-crypto/tree/main/noise-protocol) - an implementation for Racket
+[racket-salty-crypto/noise-protocol](https://git.leastfixedpoint.com/tonyg/racket-salty-crypto/src/branch/main/noise-protocol) - an implementation for Racket
 
 Old Documents
 ------
