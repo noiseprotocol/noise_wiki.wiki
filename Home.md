@@ -69,6 +69,8 @@ Libraries and tools in progress (not yet on main website)
 
 [racket-salty-crypto/noise-protocol](https://git.leastfixedpoint.com/tonyg/racket-salty-crypto/src/branch/main/noise-protocol) - an implementation for Racket
 
+[typescript-salty-crypto](https://git.leastfixedpoint.com/tonyg/typescript-salty-crypto) - an implementation for (pure) TypeScript
+
 Old Documents
 ------
 [Old specification](https://github.com/noiseprotocol/noise_spec/wiki) (from 2013 to mid-2014 the Noise "spec" was kept in a wiki)
